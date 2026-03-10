@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #4F46E5;
+  --secondary-color: #9333EA;
+}
+
+@theme {
+  --color-brand-primary: var(--primary-color);
+  --color-brand-secondary: var(--secondary-color);
+}
