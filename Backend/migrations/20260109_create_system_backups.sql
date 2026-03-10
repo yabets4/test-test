@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS system_backups (
+    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    status VARCHAR(50) NOT NULL,
+    file_size VARCHAR(50) NOT NULL,
+    filename VARCHAR(255)
+);

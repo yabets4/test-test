@@ -1,0 +1,38 @@
+│   ├── components/
+│   │   ├── Button.jsx
+│   │   ├── Input.jsx
+│   │   └── Modal.jsx
+│   ├── features/
+│   │   ├── tenant-management/
+│   │   │   ├── components/
+│   │   │   │   ├── OnboardingForm.jsx
+│   │   │   │   └── TenantStatusCard.jsx
+│   │   │   └── pages/
+│   │   │   │   ├── TenantDashboardPage.jsx
+│   │   │   │   └── OnboardingWizardPage.jsx
+│   │   ├── billing-management/
+│   │   │   ├── components/
+│   │   │   │   ├── SubscriptionTierCard.jsx
+│   │   │   │   └── BillingHistoryTable.jsx
+│   │   │   └── pages/
+│   │   │   │   ├── TierSetupPage.jsx
+│   │   │   │   └── BillingOperationsPage.jsx
+│   │   ├── global-configuration/
+│   │   │   ├── components/
+│   │   │   │   └── LocalizationSettingsForm.jsx
+│   │   │   └── pages/
+│   │   │   │   └── SecuritySettingsPage.jsx
+│   │   ├── monitoring/
+│   │   │   ├── components/
+│   │   │   │   ├── SystemHealthChart.jsx
+│   │   │   │   └── LogViewer.jsx
+│   │   │   └── pages/
+│   │   │   │   └── MonitoringDashboardPage.jsx
+│   │   └── data-management/
+│   │       ├── components/
+│   │       │   └── BackupTable.jsx
+│   │       └── pages/
+│   │           └── DataMigrationPage.jsx
+│   ├── layouts/
+│   │   ├── MainLayout.jsx
+│   │   └── Sidebar.jsx

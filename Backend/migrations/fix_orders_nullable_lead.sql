@@ -1,0 +1,1 @@
+ALTER TABLE orders ALTER COLUMN lead_id DROP NOT NULL;

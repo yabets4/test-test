@@ -1,0 +1,1 @@
+ALTER TABLE quotes ALTER COLUMN lead_id DROP NOT NULL;

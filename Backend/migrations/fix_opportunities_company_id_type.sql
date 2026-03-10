@@ -1,0 +1,1 @@
+ALTER TABLE opportunities ALTER COLUMN company_id TYPE VARCHAR(50);

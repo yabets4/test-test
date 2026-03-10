@@ -1,0 +1,1 @@
+ALTER TABLE companies ADD COLUMN IF NOT EXISTS next_tool_assignment_number INT NOT NULL DEFAULT 1;
